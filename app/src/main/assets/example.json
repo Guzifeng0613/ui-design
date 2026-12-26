@@ -1,0 +1,1804 @@
+{
+  "format": "framepad",
+  "version": 1,
+  "id": "atlas",
+  "name": "沿途 · 城市漫游",
+  "startPageId": "guide",
+  "unit": "px",
+  "origin": "top-left",
+  "pages": [
+    {
+      "id": "guide",
+      "name": "漫游首页",
+      "type": "SCREEN",
+      "width": 1024,
+      "height": 684,
+      "prompt": "横向城市指南。突出推荐路线，用户可查看详情、保存计划，或从四边呼出工具。",
+      "edges": {
+        "LEFT": "cities",
+        "RIGHT": "saved",
+        "TOP": "search",
+        "BOTTOM": "filters"
+      },
+      "boxes": [
+        {
+          "x": 36,
+          "y": 20,
+          "width": 168,
+          "height": 40,
+          "id": "wordmark",
+          "pageId": "guide",
+          "kind": "TEXT",
+          "label": "沿途   /   ATLAS",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 36,
+            "y": 20,
+            "width": 168,
+            "height": 40,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "START"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 211,
+          "y": 20,
+          "width": 100,
+          "height": 40,
+          "id": "city",
+          "pageId": "guide",
+          "kind": "DRAWER",
+          "label": "杭州",
+          "prompt": "",
+          "hint": "也可从左边缘向右滑，切换城市",
+          "locked": false,
+          "layout": {
+            "x": 211,
+            "y": 20,
+            "width": 100,
+            "height": 40,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "START"
+          },
+          "interaction": {
+            "action": "SLIDE",
+            "targetPageId": "cities",
+            "edge": "LEFT",
+            "description": "滑出面板 · 左侧"
+          }
+        },
+        {
+          "x": 370,
+          "y": 18,
+          "width": 348,
+          "height": 44,
+          "id": "query",
+          "pageId": "guide",
+          "kind": "SEARCH",
+          "label": "搜索街区与路线",
+          "prompt": "弹出搜索面板，优先展示附近目的地。",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 370,
+            "y": 18,
+            "width": 348,
+            "height": 44,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "START"
+          },
+          "interaction": {
+            "action": "SLIDE",
+            "targetPageId": "search",
+            "edge": "TOP",
+            "description": "滑出面板 · 顶部"
+          }
+        },
+        {
+          "x": 826,
+          "y": 20,
+          "width": 98,
+          "height": 40,
+          "id": "bookmarks",
+          "pageId": "guide",
+          "kind": "DRAWER",
+          "label": "已收藏",
+          "prompt": "",
+          "hint": "查看已收藏的路线",
+          "locked": false,
+          "layout": {
+            "x": 826,
+            "y": 20,
+            "width": 98,
+            "height": 40,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "START"
+          },
+          "interaction": {
+            "action": "SLIDE",
+            "targetPageId": "saved",
+            "edge": "RIGHT",
+            "description": "滑出面板 · 右侧"
+          }
+        },
+        {
+          "x": 944,
+          "y": 18,
+          "width": 44,
+          "height": 44,
+          "id": "avatar",
+          "pageId": "guide",
+          "kind": "AVATAR",
+          "label": "",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 944,
+            "y": 18,
+            "width": 44,
+            "height": 44,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "START"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 0,
+          "y": 76,
+          "width": 1024,
+          "height": 6,
+          "id": "separator",
+          "pageId": "guide",
+          "kind": "DIVIDER",
+          "label": "",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 0,
+            "y": 76,
+            "width": 1024,
+            "height": 6,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "STRETCH",
+            "vertical": "START"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 36,
+          "y": 108,
+          "width": 560,
+          "height": 278,
+          "id": "hero",
+          "pageId": "guide",
+          "kind": "IMAGE",
+          "label": "",
+          "prompt": "宽幅封面，西湖清晨薄雾，保留建筑与湖面的层次。",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 36,
+            "y": 108,
+            "width": 560,
+            "height": 278,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 36,
+          "y": 108,
+          "width": 560,
+          "height": 278,
+          "id": "heroLink",
+          "pageId": "guide",
+          "kind": "HOTSPOT",
+          "label": "",
+          "prompt": "",
+          "hint": "打开湖滨漫游路线",
+          "locked": false,
+          "layout": {
+            "x": 36,
+            "y": 108,
+            "width": 560,
+            "height": 278,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "GO",
+            "targetPageId": "route",
+            "edge": "LEFT",
+            "description": "跳转页面"
+          }
+        },
+        {
+          "x": 632,
+          "y": 108,
+          "width": 160,
+          "height": 34,
+          "id": "edition",
+          "pageId": "guide",
+          "kind": "TIP",
+          "label": "本周推荐    /    01",
+          "prompt": "",
+          "hint": "每周一更新一条本地人推荐的步行路线",
+          "locked": false,
+          "layout": {
+            "x": 632,
+            "y": 108,
+            "width": 160,
+            "height": 34,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 632,
+          "y": 150,
+          "width": 356,
+          "height": 58,
+          "id": "routeTitle",
+          "pageId": "guide",
+          "kind": "HEADER",
+          "label": "湖滨漫游 · 从断桥到北山街",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 632,
+            "y": 150,
+            "width": 356,
+            "height": 58,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 632,
+          "y": 220,
+          "width": 356,
+          "height": 36,
+          "id": "routeTime",
+          "pageId": "guide",
+          "kind": "TEXT",
+          "label": "杭州   /   步行 3.6 公里    ·    约 90 分钟",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 632,
+            "y": 220,
+            "width": 356,
+            "height": 36,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 632,
+          "y": 263,
+          "width": 356,
+          "height": 36,
+          "id": "routeIntro",
+          "pageId": "guide",
+          "kind": "TEXT",
+          "label": "沿着湖边走，穿过梧桐和旧建筑。",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 632,
+            "y": 263,
+            "width": 356,
+            "height": 36,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 632,
+          "y": 332,
+          "width": 208,
+          "height": 54,
+          "id": "detail",
+          "pageId": "guide",
+          "kind": "LINK",
+          "label": "查看路线",
+          "prompt": "进入详情页，保留首页的浏览位置。",
+          "hint": "查看途经地点和步行时间",
+          "locked": false,
+          "layout": {
+            "x": 632,
+            "y": 332,
+            "width": 208,
+            "height": 54,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "GO",
+            "targetPageId": "route",
+            "edge": "LEFT",
+            "description": "跳转页面"
+          }
+        },
+        {
+          "x": 854,
+          "y": 332,
+          "width": 134,
+          "height": 54,
+          "id": "save",
+          "pageId": "guide",
+          "kind": "POPUP",
+          "label": "加入计划",
+          "prompt": "弹出确认窗口，不离开当前页面。",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 854,
+            "y": 332,
+            "width": 134,
+            "height": 54,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "OPEN",
+            "targetPageId": "plan",
+            "edge": "LEFT",
+            "description": "显示弹窗"
+          }
+        },
+        {
+          "x": 48,
+          "y": 116,
+          "width": 56,
+          "height": 42,
+          "id": "spot",
+          "pageId": "guide",
+          "kind": "NOTE",
+          "label": "封面裁切",
+          "prompt": "图片焦点在左上方的桥，手机端裁切时不要遮住。",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 48,
+            "y": 116,
+            "width": 56,
+            "height": 42,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 36,
+          "y": 412,
+          "width": 256,
+          "height": 48,
+          "id": "listTitle",
+          "pageId": "guide",
+          "kind": "TEXT",
+          "label": "更多城市散步   /   03",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 36,
+            "y": 412,
+            "width": 256,
+            "height": 48,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 868,
+          "y": 418,
+          "width": 120,
+          "height": 38,
+          "id": "filter",
+          "pageId": "guide",
+          "kind": "DRAWER",
+          "label": "筛选路线",
+          "prompt": "",
+          "hint": "从底部上滑也能打开筛选",
+          "locked": false,
+          "layout": {
+            "x": 868,
+            "y": 418,
+            "width": 120,
+            "height": 38,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "SLIDE",
+            "targetPageId": "filters",
+            "edge": "BOTTOM",
+            "description": "滑出面板 · 底部"
+          }
+        },
+        {
+          "x": 36,
+          "y": 476,
+          "width": 306,
+          "height": 116,
+          "id": "cover0",
+          "pageId": "guide",
+          "kind": "IMAGE",
+          "label": "",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 36,
+            "y": 476,
+            "width": 306,
+            "height": 116,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 36,
+          "y": 599,
+          "width": 134,
+          "height": 42,
+          "id": "name0",
+          "pageId": "guide",
+          "kind": "TEXT",
+          "label": "小河直街",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 36,
+            "y": 599,
+            "width": 134,
+            "height": 42,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 189,
+          "y": 603,
+          "width": 153,
+          "height": 34,
+          "id": "subtitle0",
+          "pageId": "guide",
+          "kind": "TIP",
+          "label": "运河边 · 45 分钟",
+          "prompt": "",
+          "hint": "示例路线卡片，留给设计师补充内容。",
+          "locked": false,
+          "layout": {
+            "x": 189,
+            "y": 603,
+            "width": 153,
+            "height": 34,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 359,
+          "y": 476,
+          "width": 306,
+          "height": 116,
+          "id": "cover1",
+          "pageId": "guide",
+          "kind": "IMAGE",
+          "label": "",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 359,
+            "y": 476,
+            "width": 306,
+            "height": 116,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 359,
+          "y": 599,
+          "width": 134,
+          "height": 42,
+          "id": "name1",
+          "pageId": "guide",
+          "kind": "TEXT",
+          "label": "九溪烟树",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 359,
+            "y": 599,
+            "width": 134,
+            "height": 42,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 512,
+          "y": 603,
+          "width": 153,
+          "height": 34,
+          "id": "subtitle1",
+          "pageId": "guide",
+          "kind": "TIP",
+          "label": "山林间 · 2 小时",
+          "prompt": "",
+          "hint": "示例路线卡片，留给设计师补充内容。",
+          "locked": false,
+          "layout": {
+            "x": 512,
+            "y": 603,
+            "width": 153,
+            "height": 34,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 682,
+          "y": 476,
+          "width": 306,
+          "height": 116,
+          "id": "cover2",
+          "pageId": "guide",
+          "kind": "IMAGE",
+          "label": "",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 682,
+            "y": 476,
+            "width": 306,
+            "height": 116,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 682,
+          "y": 599,
+          "width": 134,
+          "height": 42,
+          "id": "name2",
+          "pageId": "guide",
+          "kind": "TEXT",
+          "label": "南宋御街",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 682,
+            "y": 599,
+            "width": 134,
+            "height": 42,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 835,
+          "y": 603,
+          "width": 153,
+          "height": 34,
+          "id": "subtitle2",
+          "pageId": "guide",
+          "kind": "TIP",
+          "label": "老城区 · 60 分钟",
+          "prompt": "",
+          "hint": "示例路线卡片，留给设计师补充内容。",
+          "locked": false,
+          "layout": {
+            "x": 835,
+            "y": 603,
+            "width": 153,
+            "height": 34,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route",
+      "name": "路线详情",
+      "type": "SCREEN",
+      "width": 1024,
+      "height": 684,
+      "prompt": "路线详情可以返回首页；右侧显示步行顺序。",
+      "edges": {},
+      "boxes": [
+        {
+          "x": 36,
+          "y": 24,
+          "width": 108,
+          "height": 44,
+          "id": "return",
+          "pageId": "route",
+          "kind": "RETURN",
+          "label": "‹  返回",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 36,
+            "y": 24,
+            "width": 108,
+            "height": 44,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "START"
+          },
+          "interaction": {
+            "action": "BACK",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "返回上一页"
+          }
+        },
+        {
+          "x": 180,
+          "y": 16,
+          "width": 660,
+          "height": 60,
+          "id": "routeHeader",
+          "pageId": "route",
+          "kind": "HEADER",
+          "label": "湖滨漫游",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 180,
+            "y": 16,
+            "width": 660,
+            "height": 60,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 858,
+          "y": 24,
+          "width": 130,
+          "height": 44,
+          "id": "planAgain",
+          "pageId": "route",
+          "kind": "POPUP",
+          "label": "加入计划",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 858,
+            "y": 24,
+            "width": 130,
+            "height": 44,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "OPEN",
+            "targetPageId": "plan",
+            "edge": "LEFT",
+            "description": "显示弹窗"
+          }
+        },
+        {
+          "x": 36,
+          "y": 108,
+          "width": 548,
+          "height": 534,
+          "id": "map",
+          "pageId": "route",
+          "kind": "IMAGE",
+          "label": "路线地图",
+          "prompt": "使用浅色底图，标注起点与沿途停靠点。",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 36,
+            "y": 108,
+            "width": 548,
+            "height": 534,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 616,
+          "y": 108,
+          "width": 372,
+          "height": 92,
+          "id": "distance",
+          "pageId": "route",
+          "kind": "CARD",
+          "label": "3.6 公里    /    建议 90 分钟",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 616,
+            "y": 108,
+            "width": 372,
+            "height": 92,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 616,
+          "y": 216,
+          "width": 372,
+          "height": 66,
+          "id": "stop0",
+          "pageId": "route",
+          "kind": "ROW",
+          "label": "01    断桥残雪     ·     09:00",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 616,
+            "y": 216,
+            "width": 372,
+            "height": 66,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 616,
+          "y": 292,
+          "width": 372,
+          "height": 66,
+          "id": "stop1",
+          "pageId": "route",
+          "kind": "ROW",
+          "label": "02    西泠桥     ·     09:30",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 616,
+            "y": 292,
+            "width": 372,
+            "height": 66,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 616,
+          "y": 368,
+          "width": 372,
+          "height": 66,
+          "id": "stop2",
+          "pageId": "route",
+          "kind": "ROW",
+          "label": "03    孤山公园     ·     09:50",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 616,
+            "y": 368,
+            "width": 372,
+            "height": 66,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 616,
+          "y": 444,
+          "width": 372,
+          "height": 66,
+          "id": "stop3",
+          "pageId": "route",
+          "kind": "ROW",
+          "label": "04    北山街     ·     10:30",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 616,
+            "y": 444,
+            "width": 372,
+            "height": 66,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 616,
+          "y": 582,
+          "width": 372,
+          "height": 60,
+          "id": "finish",
+          "pageId": "route",
+          "kind": "BUTTON",
+          "label": "完成浏览，返回首页",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 616,
+            "y": 582,
+            "width": 372,
+            "height": 60,
+            "canvasWidth": 1024,
+            "canvasHeight": 684,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "BACK",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "返回上一页"
+          }
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "name": "加入计划",
+      "type": "DIALOG",
+      "width": 360,
+      "height": 220,
+      "prompt": "居中显示，点击遮罩关闭。这里只演示确认流程。",
+      "edges": {},
+      "boxes": [
+        {
+          "x": 22,
+          "y": 14,
+          "width": 316,
+          "height": 56,
+          "id": "planTitle",
+          "pageId": "plan",
+          "kind": "HEADER",
+          "label": "加入周末计划？",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 22,
+            "y": 14,
+            "width": 316,
+            "height": 56,
+            "canvasWidth": 360,
+            "canvasHeight": 220,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 42,
+          "y": 82,
+          "width": 290,
+          "height": 42,
+          "id": "planText",
+          "pageId": "plan",
+          "kind": "TEXT",
+          "label": "湖滨漫游   /   约 90 分钟",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 42,
+            "y": 82,
+            "width": 290,
+            "height": 42,
+            "canvasWidth": 360,
+            "canvasHeight": 220,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 24,
+          "y": 148,
+          "width": 142,
+          "height": 48,
+          "id": "cancel",
+          "pageId": "plan",
+          "kind": "DISMISS",
+          "label": "取消",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 24,
+            "y": 148,
+            "width": 142,
+            "height": 48,
+            "canvasWidth": 360,
+            "canvasHeight": 220,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "CLOSE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "关闭浮层"
+          }
+        },
+        {
+          "x": 182,
+          "y": 148,
+          "width": 154,
+          "height": 48,
+          "id": "confirm",
+          "pageId": "plan",
+          "kind": "BUTTON",
+          "label": "确认加入",
+          "prompt": "",
+          "hint": "演示确认后关闭弹窗",
+          "locked": false,
+          "layout": {
+            "x": 182,
+            "y": 148,
+            "width": 154,
+            "height": 48,
+            "canvasWidth": 360,
+            "canvasHeight": 220,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "CLOSE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "关闭浮层"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cities",
+      "name": "切换城市",
+      "type": "PANEL",
+      "width": 312,
+      "height": 684,
+      "prompt": "侧栏铺满画布高度。点击空白遮罩或反向滑动收起。",
+      "edges": {},
+      "boxes": [
+        {
+          "x": 24,
+          "y": 22,
+          "width": 264,
+          "height": 56,
+          "id": "citiesHead",
+          "pageId": "cities",
+          "kind": "HEADER",
+          "label": "切换城市",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 24,
+            "y": 22,
+            "width": 264,
+            "height": 56,
+            "canvasWidth": 312,
+            "canvasHeight": 684,
+            "horizontal": "STRETCH",
+            "vertical": "START"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 24,
+          "y": 102,
+          "width": 264,
+          "height": 58,
+          "id": "citiesRow0",
+          "pageId": "cities",
+          "kind": "ROW",
+          "label": "杭州  ·  当前城市",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 24,
+            "y": 102,
+            "width": 264,
+            "height": 58,
+            "canvasWidth": 312,
+            "canvasHeight": 684,
+            "horizontal": "STRETCH",
+            "vertical": "START"
+          },
+          "interaction": {
+            "action": "CLOSE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "关闭浮层"
+          }
+        },
+        {
+          "x": 24,
+          "y": 170,
+          "width": 264,
+          "height": 58,
+          "id": "citiesRow1",
+          "pageId": "cities",
+          "kind": "ROW",
+          "label": "上海",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 24,
+            "y": 170,
+            "width": 264,
+            "height": 58,
+            "canvasWidth": 312,
+            "canvasHeight": 684,
+            "horizontal": "STRETCH",
+            "vertical": "START"
+          },
+          "interaction": {
+            "action": "CLOSE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "关闭浮层"
+          }
+        },
+        {
+          "x": 24,
+          "y": 238,
+          "width": 264,
+          "height": 58,
+          "id": "citiesRow2",
+          "pageId": "cities",
+          "kind": "ROW",
+          "label": "苏州",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 24,
+            "y": 238,
+            "width": 264,
+            "height": 58,
+            "canvasWidth": 312,
+            "canvasHeight": 684,
+            "horizontal": "STRETCH",
+            "vertical": "START"
+          },
+          "interaction": {
+            "action": "CLOSE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "关闭浮层"
+          }
+        },
+        {
+          "x": 24,
+          "y": 306,
+          "width": 264,
+          "height": 58,
+          "id": "citiesRow3",
+          "pageId": "cities",
+          "kind": "ROW",
+          "label": "南京",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 24,
+            "y": 306,
+            "width": 264,
+            "height": 58,
+            "canvasWidth": 312,
+            "canvasHeight": 684,
+            "horizontal": "STRETCH",
+            "vertical": "START"
+          },
+          "interaction": {
+            "action": "CLOSE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "关闭浮层"
+          }
+        },
+        {
+          "x": 24,
+          "y": 612,
+          "width": 264,
+          "height": 48,
+          "id": "citiesClose",
+          "pageId": "cities",
+          "kind": "DISMISS",
+          "label": "关闭",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 24,
+            "y": 612,
+            "width": 264,
+            "height": 48,
+            "canvasWidth": 312,
+            "canvasHeight": 684,
+            "horizontal": "STRETCH",
+            "vertical": "END"
+          },
+          "interaction": {
+            "action": "CLOSE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "关闭浮层"
+          }
+        }
+      ]
+    },
+    {
+      "id": "saved",
+      "name": "已收藏",
+      "type": "PANEL",
+      "width": 312,
+      "height": 684,
+      "prompt": "侧栏铺满画布高度。点击空白遮罩或反向滑动收起。",
+      "edges": {},
+      "boxes": [
+        {
+          "x": 24,
+          "y": 22,
+          "width": 264,
+          "height": 56,
+          "id": "savedHead",
+          "pageId": "saved",
+          "kind": "HEADER",
+          "label": "已收藏",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 24,
+            "y": 22,
+            "width": 264,
+            "height": 56,
+            "canvasWidth": 312,
+            "canvasHeight": 684,
+            "horizontal": "STRETCH",
+            "vertical": "START"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 24,
+          "y": 102,
+          "width": 264,
+          "height": 58,
+          "id": "savedRow0",
+          "pageId": "saved",
+          "kind": "ROW",
+          "label": "湖滨漫游",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 24,
+            "y": 102,
+            "width": 264,
+            "height": 58,
+            "canvasWidth": 312,
+            "canvasHeight": 684,
+            "horizontal": "STRETCH",
+            "vertical": "START"
+          },
+          "interaction": {
+            "action": "GO",
+            "targetPageId": "route",
+            "edge": "LEFT",
+            "description": "跳转页面"
+          }
+        },
+        {
+          "x": 24,
+          "y": 170,
+          "width": 264,
+          "height": 58,
+          "id": "savedRow1",
+          "pageId": "saved",
+          "kind": "ROW",
+          "label": "南宋御街",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 24,
+            "y": 170,
+            "width": 264,
+            "height": 58,
+            "canvasWidth": 312,
+            "canvasHeight": 684,
+            "horizontal": "STRETCH",
+            "vertical": "START"
+          },
+          "interaction": {
+            "action": "GO",
+            "targetPageId": "route",
+            "edge": "LEFT",
+            "description": "跳转页面"
+          }
+        },
+        {
+          "x": 24,
+          "y": 612,
+          "width": 264,
+          "height": 48,
+          "id": "savedClose",
+          "pageId": "saved",
+          "kind": "DISMISS",
+          "label": "关闭",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 24,
+            "y": 612,
+            "width": 264,
+            "height": 48,
+            "canvasWidth": 312,
+            "canvasHeight": 684,
+            "horizontal": "STRETCH",
+            "vertical": "END"
+          },
+          "interaction": {
+            "action": "CLOSE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "关闭浮层"
+          }
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "name": "搜索",
+      "type": "PANEL",
+      "width": 1024,
+      "height": 184,
+      "prompt": "从顶部下滑调出搜索。",
+      "edges": {},
+      "boxes": [
+        {
+          "x": 36,
+          "y": 26,
+          "width": 798,
+          "height": 58,
+          "id": "searchInput",
+          "pageId": "search",
+          "kind": "SEARCH",
+          "label": "搜索路线、地点或关键词",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 36,
+            "y": 26,
+            "width": 798,
+            "height": 58,
+            "canvasWidth": 1024,
+            "canvasHeight": 184,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 858,
+          "y": 26,
+          "width": 130,
+          "height": 58,
+          "id": "searchClose",
+          "pageId": "search",
+          "kind": "DISMISS",
+          "label": "取消",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 858,
+            "y": 26,
+            "width": 130,
+            "height": 58,
+            "canvasWidth": 1024,
+            "canvasHeight": 184,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "CLOSE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "关闭浮层"
+          }
+        },
+        {
+          "x": 36,
+          "y": 100,
+          "width": 952,
+          "height": 54,
+          "id": "recent",
+          "pageId": "search",
+          "kind": "ROW",
+          "label": "最近搜索   /   湖滨漫游",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 36,
+            "y": 100,
+            "width": 952,
+            "height": 54,
+            "canvasWidth": 1024,
+            "canvasHeight": 184,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "GO",
+            "targetPageId": "route",
+            "edge": "LEFT",
+            "description": "跳转页面"
+          }
+        }
+      ]
+    },
+    {
+      "id": "filters",
+      "name": "筛选路线",
+      "type": "PANEL",
+      "width": 1024,
+      "height": 260,
+      "prompt": "从底部展开的筛选面板。",
+      "edges": {},
+      "boxes": [
+        {
+          "x": 36,
+          "y": 18,
+          "width": 952,
+          "height": 58,
+          "id": "filtersTitle",
+          "pageId": "filters",
+          "kind": "HEADER",
+          "label": "筛选路线",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 36,
+            "y": 18,
+            "width": 952,
+            "height": 58,
+            "canvasWidth": 1024,
+            "canvasHeight": 260,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 56,
+          "y": 114,
+          "width": 198,
+          "height": 44,
+          "id": "option0",
+          "pageId": "filters",
+          "kind": "CHECK",
+          "label": "1 小时内",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 56,
+            "y": 114,
+            "width": 198,
+            "height": 44,
+            "canvasWidth": 1024,
+            "canvasHeight": 260,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 288,
+          "y": 114,
+          "width": 198,
+          "height": 44,
+          "id": "option1",
+          "pageId": "filters",
+          "kind": "CHECK",
+          "label": "1–2 小时",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 288,
+            "y": 114,
+            "width": 198,
+            "height": 44,
+            "canvasWidth": 1024,
+            "canvasHeight": 260,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 520,
+          "y": 114,
+          "width": 198,
+          "height": 44,
+          "id": "option2",
+          "pageId": "filters",
+          "kind": "CHECK",
+          "label": "沿湖",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 520,
+            "y": 114,
+            "width": 198,
+            "height": 44,
+            "canvasWidth": 1024,
+            "canvasHeight": 260,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 752,
+          "y": 114,
+          "width": 198,
+          "height": 44,
+          "id": "option3",
+          "pageId": "filters",
+          "kind": "CHECK",
+          "label": "适合家庭",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 752,
+            "y": 114,
+            "width": 198,
+            "height": 44,
+            "canvasWidth": 1024,
+            "canvasHeight": 260,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "NONE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "无动作"
+          }
+        },
+        {
+          "x": 350,
+          "y": 188,
+          "width": 324,
+          "height": 50,
+          "id": "apply",
+          "pageId": "filters",
+          "kind": "BUTTON",
+          "label": "查看路线",
+          "prompt": "",
+          "hint": "",
+          "locked": false,
+          "layout": {
+            "x": 350,
+            "y": 188,
+            "width": 324,
+            "height": 50,
+            "canvasWidth": 1024,
+            "canvasHeight": 260,
+            "horizontal": "SCALE",
+            "vertical": "SCALE"
+          },
+          "interaction": {
+            "action": "CLOSE",
+            "targetPageId": "",
+            "edge": "LEFT",
+            "description": "关闭浮层"
+          }
+        }
+      ]
+    }
+  ]
+}
